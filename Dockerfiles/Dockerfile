@@ -7,6 +7,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     tesseract-ocr \
     && rm -rf /var/lib/apt/lists/*
 
+# Copy the static uv binary directly from the official image (fast & clean)
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /usr/local/bin/
+
+
 # --- Poetry --no-cache-dir ------------------------------------------------------------------
 RUN pip install --no-cache-dir poetry
 
