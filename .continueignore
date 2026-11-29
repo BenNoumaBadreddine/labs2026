@@ -1,0 +1,11 @@
+# Ignore directories and large datasets
+.venv/
+__pycache__/
+data/
+logs/
+# Ignore any directories or files that are known to hold large datasets
+large_datasets/
+# Or any pattern that matches large data files
+*.bin
+*.dat
+graphify-out/
