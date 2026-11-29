@@ -14,7 +14,6 @@ mcpServers:
     command: npx
     args:
       - "@playwright/mcp@latest"
-    default: /bin/bash
     cwd: /
     env:
       LANG: en_US.UTF-8
@@ -28,13 +27,11 @@ mcpServers:
         - pipe
       detached: false
 
-  - name: "Memory MCP"
-    version: "0.0.1"
-    schema: "v1"
-    command: "npx"
-    args: 
-        - "-y"
-        - "@modelcontextprotocol/server-memory"
+  - name: Memory MCP
+    command: npx
+    args:
+      - "-y"
+      - "@modelcontextprotocol/server-memory"
     env: {}
 
   - name: GitHub
@@ -44,4 +41,7 @@ mcpServers:
       - "@modelcontextprotocol/server-github"
     env: {}
 
-
+  - name: Graphify
+    command: graphify-mcp
+    args:
+      - /workspaces/graphify-out/graph.json
