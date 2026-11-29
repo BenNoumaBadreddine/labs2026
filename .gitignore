@@ -4,7 +4,7 @@
 # wget --no-check-certificate http://gist.githubusercontent.com/kmorcinek/2710267/raw/.gitignore
 
 data/
-
+graphify-out/
 
 # User-specific files
 *.suo
@@ -259,6 +259,7 @@ http-client.private.env.json
 #####
 # End of core ignore list, below put you custom 'per project' settings (patterns or path)
 #####
+workspaces/.devcontainer/devcontainer.env
 Scripts/*.exe
 DataAccess/DataAccess.Tests/Scripts/*.dll
 DataAccess/DataAccess.Tests/Scripts/*.exe
@@ -318,3 +319,4 @@ __queuestorage__
 .coverage
 AzuriteConfig
 *.isorted
+.devcontainer/devcontainer.env
