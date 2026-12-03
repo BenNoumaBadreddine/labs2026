@@ -259,6 +259,7 @@ http-client.private.env.json
 #####
 # End of core ignore list, below put you custom 'per project' settings (patterns or path)
 #####
+workspaces/.devcontainer/devcontainer.env
 Scripts/*.exe
 DataAccess/DataAccess.Tests/Scripts/*.dll
 DataAccess/DataAccess.Tests/Scripts/*.exe
