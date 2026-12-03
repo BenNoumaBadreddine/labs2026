@@ -319,4 +319,3 @@ __queuestorage__
 .coverage
 AzuriteConfig
 *.isorted
-.devcontainer/devcontainer.env
